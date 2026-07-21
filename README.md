@@ -13,10 +13,11 @@
 **Date:** December 12, 2025  
 **Classification:** Public Release  
 **Authors:** Tunjay Akbarli  
-**Organization:** NeXTHub Corporation.
+**Organization:** Omnira SA.
 
 **Copyright Notice:**  
-© 2025 NeXTHub Corporation. This document describes Azerbaijan's first sovereign CPU architecture. All rights reserved. Released under open-source licensing terms.
+© 2025 Omnira SA. 
+This document describes Azerbaijan's first sovereign CPU architecture. All rights reserved. Released under open-source licensing terms.
 
 ---
 
